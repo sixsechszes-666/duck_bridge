@@ -1,0 +1,5 @@
+node_modules/
+duck_capture.json
+duck_infra/
+*.log
+.env

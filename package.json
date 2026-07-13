@@ -1,0 +1,15 @@
+{
+  "name": "duck-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Локальный HTTP-мост к duck.ai (бесплатный ИИ) для скриптов и ботов",
+  "main": "duck_bridge.js",
+  "scripts": {
+    "start": "node duck_bridge.js",
+    "capture": "node duck_capture.js"
+  },
+  "dependencies": {
+    "cloakbrowser": "^0.3.30",
+    "playwright": "^1.49.0"
+  }
+}
